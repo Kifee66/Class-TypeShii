@@ -1,0 +1,175 @@
+
+
+                GROUP NAME:CODESLAYER
+
+GROUP MEMBERS                                           ADMISSION
+Taybah Rajab                                          CIT-223-002/2025
+Fridah Sang                                           CIT-223-051/2025
+Michael Kiberenge                                     CIT-223-004/2025
+Gikundi Samuel                                        CIT-223-036/2025
+
+
+3.A PROGRAM THAT COMPUTES SQUARES AND CUBES OF NUMBERS OF THE FIRST 20 INTEGERS
+#include <stdio.h>
+
+int main() {
+    int square, cube;
+
+    printf("N\tSquare\tCube\n"); // Header
+
+    for (int i = 1; i <= 20; i++) {
+        square = i * i;
+        cube = i * i * i;
+        printf("%d\t%d\t%d\n", i, square, cube);
+    }
+
+    return 0;
+}
+
+
+
+
+
+
+
+4.PROGRAM TO GENERATE PRIME NUMBERS OF USER'S LIKING
+#include <stdio.h>
+int main()
+{
+    int start,end,x,y,isprime;
+     printf("Enter the starting range x: ");
+     scanf("%d",&start);
+
+     printf("Enter the ending range y: ");
+     scanf("%d",&end);
+
+     printf("Prime numbers between %d and %d are: \n",start,end);
+
+     for(x=start; x<=end; x++)
+     {
+       if(x<2)continue;
+       isprime=1;
+
+       for(y=2; y*y<=x; y++)
+       {
+           if(x%y==0)
+           {
+               isprime=0;
+               break;
+           }
+       }
+       if(isprime)
+       {
+           printf("%d",x);
+           printf("\n");
+       }
+     }
+
+    return 0;
+}
+
+
+
+
+5.A PROGRAM THAT DISPLAYS ALL LEAP YEARS WHEN USER INPUTS THE RANGE OF YEARS
+#include <stdio.h>
+
+int main()
+{
+    int startYear, endYear, year;
+
+    // Ask user for range
+    printf("Enter starting year: ");
+    scanf("%d", &startYear);
+
+    printf("Enter ending year: ");
+    scanf("%d", &endYear);
+
+    printf("\nLeap years between %d and %d are:\n", startYear, endYear);
+
+    for (year = startYear; year <= endYear; year++)
+    {
+        if (year % 4 == 0)
+        {
+            printf("%d\n", year);
+        }
+    }
+
+    return 0;
+}
+
+
+
+
+
+6a,(Reducing number of integers in rows)
+#include <stdio.h>
+
+int main() {
+    for (int i = 5; i >= 1; i--) {      // controls number of rows
+        for (int j = 1; j <= i; j++) { // prints numbers in each row
+            printf("%d", j);
+        }
+        printf("\n");
+    }
+    return 0;
+}
+
+
+
+
+
+
+6b,(Asteric pattern)
+#include <stdio.h>
+
+int main() {
+    int i, j;
+
+    // Upper part
+    for(i = 1; i <= 5; i++) {
+        for(j = 1; j <= (2 * i - 1); j++) {
+            printf("*");
+        }
+        printf("\n");
+    }
+
+    // Lower part
+    for(i = 5; i >= 1; i--) {
+        for(j = 1; j <= (2 * i - 1); j++) {
+            printf("*");
+        }
+        printf("\n");
+    }
+
+    return 0;
+}
+
+
+6c,(The Asteric Pyramid pattern)
+#include <stdio.h>
+
+int main() {
+    int rows;
+
+    printf("Enter number of rows: ");
+    scanf("%d", &rows);
+
+    for (int i = 1; i <= rows; i++) {
+
+        // Print spaces
+        for (int j = 1; j <= rows - i; j++) {
+            printf(" ");
+        }
+
+        // Print stars
+        for (int k = 1; k <= (2 * i - 1); k++) {
+            printf("*");
+        }
+
+        // Move to next line
+        printf("\n");
+    }
+
+    return 0;
+}
